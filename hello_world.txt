@@ -3,4 +3,4 @@ is
 a
 test!
 
-After setting up defeault message
+After setting up default message!
