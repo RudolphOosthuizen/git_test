@@ -4,3 +4,6 @@ a
 test!
 
 After setting up default message!
+
+
+This was added after refreshing my memories of using git!
